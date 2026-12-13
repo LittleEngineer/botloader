@@ -32,7 +32,7 @@ using a `YEAR.MAJOR.MINOR` version scheme (e.g. `2026.5.1`):
 
 ## [Unreleased]
 
-## [2026.1.3] - 2026-12-13
+## [2026.1.3] - 2026-12-14
 
 ### Added:
 
@@ -49,6 +49,8 @@ using a `YEAR.MAJOR.MINOR` version scheme (e.g. `2026.5.1`):
   helper functions to retrieve the flags.
 - Webhooks can create threads within forums, and can create messages within threads.
 - Forum threads created by `createForumThread` respect flags and attachments.
+- New Discord V2 components: radio group, overflow menu, collapsible, and color picker.
+- Thumbnail `size` field.
 
 ### Changed
 - `createForumThread()` returns a `PublicThread` keeping in line with Discord's API,
@@ -56,12 +58,16 @@ using a `YEAR.MAJOR.MINOR` version scheme (e.g. `2026.5.1`):
 - `Webhook.execute()` accepts a full `CreateWebhookMessageFields` instead of
   `CreateMessageFields`. This allows a thread name/thread ID to be provided for the
   webhook to execute within.
+- Updated twilight to latest main branch.
+- `Label` and `Section` components use a narrower type for their internal components
+  instead of using `AnyComponent`.
 
 ### Fixed
 
 - Scripts could error out if a select menu/attachment within a modal was optional and no
   options/attachments were provides. The resolved data within a modal submit interaction
   payload from Discord is optional, which lead to the issue.
+
 
 ## [2026.1.2] - 2026-11-16
 
